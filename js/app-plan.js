@@ -46,6 +46,7 @@ A.routes.ueben = { title:"Üben", tab:"ueben", render(root){
     ["vertrauen","🤝","Vertrauens Training","Was stärkt und was zerstört Vertrauen"],
     ["stimme","🗣️","Stimme und Aussprache","Betonung, Pausen, Tempo, Zungenbrecher"],
     ["tagesmix","⏱️","Tagesmix","15 bis 20 Minuten gemischte Übungen"],
+    ["preise","💶","Preise","Preis Spickzettel und Preis Quiz"],
     ["live","🎬","So klingt es live","Vorbild aus den Trainer Videos"],
     ["tipps","💡","Tipps: Auftreten","Stimme, Gestik, Auftreten, Vertrauen"]
   ];

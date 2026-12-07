@@ -14,7 +14,9 @@ window.PLAN = {
       { id: "d2b", t: "Lückentext: Einstieg", mode: "luecken", params: { phase: "einstieg" }, min: 10 },
       { id: "d2c", t: "Lernkarten: Abrechnung raussuchen", mode: "karten", params: { phase: "abrechnung" }, min: 15 },
       { id: "d2d", t: "Vorlesen lassen und nachsprechen: Einstieg und Abrechnung", mode: "lesen", params: { phase: "abrechnung" }, min: 10 },
-      { id: "d2e", t: "Vertrauens Training, 5 Fragen", mode: "vertrauen", min: 10 }
+      { id: "d2e", t: "Vertrauens Training, 5 Fragen", mode: "vertrauen", min: 10 },
+      { id: "d2p", t: "Preise: Preis Spickzettel anschauen, Tarife und Preise lesen", mode: "preise", min: 5 }
+
     ]},
     { tag: 3, titel: "Abrechnung raussuchen", dauer: "60 bis 75 Min", aufgaben: [
       { id: "d3a", t: "Erste Buchstaben: Abrechnung", mode: "buchstaben", params: { phase: "abrechnung" }, min: 10 },
@@ -38,7 +40,9 @@ window.PLAN = {
       { id: "d5c", t: "Lernkarten: Abschluss", mode: "karten", params: { phase: "abschluss" }, min: 10 },
       { id: "d5d", t: "Rollenspiel: Thema Angebot", mode: "rollen", params: { thema: "angebot" }, min: 15 },
       { id: "d5e", t: "Tempo Übung mit Spracheingabe", mode: "stimme", params: { tab: "tempo" }, min: 10 },
-      { id: "d5f", t: "Einwände 07 bis 09: Lückentext und Lernkarten", mode: "luecken", params: { phase: "ew:7-9" }, min: 15 }
+      { id: "d5f", t: "Einwände 07 bis 09: Lückentext und Lernkarten", mode: "luecken", params: { phase: "ew:7-9" }, min: 15 },
+      { id: "d5p", t: "Preise: 5 Minuten Preis Quiz, besonders 300er ab Monat 10 und 1000er 64,99 €", mode: "preisquiz", min: 5 }
+
     ]},
     { tag: 6, titel: "Abschluss und alle Phasen einzeln", dauer: "60 bis 90 Min", aufgaben: [
       { id: "d6a", t: "Erste Buchstaben: Abschluss", mode: "buchstaben", params: { phase: "abschluss" }, min: 10 },
@@ -68,7 +72,9 @@ window.PLAN = {
       { id: "d9b", t: "Rollenspiel: Einwände gemischt", mode: "rollen", params: { thema: "einwaende" }, min: 20 },
       { id: "d9c", t: "Ganzer Prüfungsmodus", mode: "pruefung", params: {}, min: 20 },
       { id: "d9d", t: "Auftreten Checkliste vor dem Spiegel", mode: "checkliste", min: 10 },
-      { id: "d9e", t: "Prüfung Einwände gemischt, alle 16", mode: "pruefung", params: { gemischt: 16 }, min: 20 }
+      { id: "d9e", t: "Prüfung Einwände gemischt, alle 16", mode: "pruefung", params: { gemischt: 16 }, min: 20 },
+      { id: "d9p", t: "Preise: Preis Quiz, 10 Fragen, Ziel mindestens 9 richtig", mode: "preisquiz", min: 5 }
+
     ]},
     { tag: 10, titel: "Flüssig und mit Auftreten", dauer: "60 bis 90 Min", aufgaben: [
       { id: "d10a", t: "Ganzer Prüfungsmodus", mode: "pruefung", params: {}, min: 20 },
@@ -96,7 +102,9 @@ window.PLAN = {
       { id: "d13b", t: "Einwand Blitzrunde mit 7 Sekunden", mode: "blitz", params: { sek: 7 }, min: 15 },
       { id: "d13c", t: "Rollenspiel: Zufallskunde", mode: "rollen", params: { thema: "zufall" }, min: 20 },
       { id: "d13d", t: "So klingt es live nachsprechen", mode: "live", min: 10 },
-      { id: "d13e", t: "Prüfung Einwände gemischt, alle 16, Ziel 90 Prozent", mode: "pruefung", params: { gemischt: 16 }, min: 20 }
+      { id: "d13e", t: "Prüfung Einwände gemischt, alle 16, Ziel 90 Prozent", mode: "pruefung", params: { gemischt: 16 }, min: 20 },
+     { id: "d13p", t: "Preise: Preis Spickzettel kurz wiederholen und Preis Quiz", mode: "preisquiz", min: 5 }
+
     ]},
     { tag: 14, titel: "Generalprobe", dauer: "60 bis 90 Min", aufgaben: [
       { id: "d14a", t: "Auftreten Checkliste", mode: "checkliste", min: 5 },

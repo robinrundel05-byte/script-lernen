@@ -13,6 +13,7 @@ Statische Lern App (PWA), komplett offline, ohne Server und ohne Bot. Fortschrit
 - Tipps pro Zeile, Checkliste, Quiz, Zungenbrecher: `js/coach-data.js` (Schlüssel = Zeilen id).
 - Rollenspiel (Kundentypen, Einwände, Erkennungsmuster): `js/roleplay-data.js`.
 - 14 Tage Plan: `js/plan-data.js`.
+- Preise Spickzettel und Preis-Quiz: `js/preise-data.js`.
 - In der App unter Mehr, Skript bearbeiten kann der Wortlaut ohne Code korrigiert und neue Phasen ergänzt werden.
 
 ## Neu bauen

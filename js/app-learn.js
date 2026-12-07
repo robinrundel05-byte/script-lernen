@@ -65,6 +65,7 @@ A.routes.lesen = { title:"Lesen", tab:"lernen", render(root, params){
         if (l.nach) h += "<div class='regie'>["+esc(l.nach)+"]</div>";
         if (showTipps) { h += coachHtml(l.id); if (l.einwand) h += A.officialTippsHtml(l.einwand); }
         h += "</div>";
+        if (l.id === "g3" && A.preisTippHtml) h += A.preisTippHtml();
       });
       h += "</div>";
     });
